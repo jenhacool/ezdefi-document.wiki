@@ -7,5 +7,5 @@ Payment process workflow:
 6. Gateway create payment and provide payment data (including QrCode) to merchant's website.
 7. Merchant's website show QRCode to customer.
 8. Customer use EzDeFi app or any other app to scan QRCode and pay.
-9. Gateway send callback to merchant's website when receive transaction.
+9. Gateway send [callback](https://github.com/jenhacool/ezdefi-document/wiki/Gateway-callback) to merchant's website when receive transaction.
 10. Merchant's website use data from callback to validate and process order.
